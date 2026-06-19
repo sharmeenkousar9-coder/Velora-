@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Velora Perfumes | Discover the Art of Luxury Fragrance</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Discover Velora Perfumes. Immerse yourself in a luxurious collection of curated men's and women's scents designed with precision and elegance.">
+  <meta name="keywords" content="perfumes, luxury fragrance, premium oud, velora, mens perfume, womens perfume">
+  
+  <!-- Google Fonts & FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       HEADER SECTION
+       ========================================================================== -->
+  <header>
+    <div class="nav-container">
+      <a href="#home" class="logo" id="header-logo">
+        VELORA
+        <span>PERFUMES</span>
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#home" class="nav-link" id="nav-link-home">Home</a>
+        <a href="#shop" class="nav-link" id="nav-link-shop">Shop</a>
+        <a href="#men" class="nav-link" id="nav-link-men" onclick="document.querySelector('[data-category=\'men\']').click()">Men</a>
+        <a href="#women" class="nav-link" id="nav-link-women" onclick="document.querySelector('[data-category=\'women\']').click()">Women</a>
+        <a href="#shop" class="nav-link" id="nav-link-collection">Collection</a>
+        <a href="#about" class="nav-link" id="nav-link-about">About Us</a>
+        <a href="#contact" class="nav-link" id="nav-link-contact">Contact</a>
+      </nav>
+      
+      <div class="nav-icons">
+        <button class="cart-icon-btn" id="cart-icon-btn" aria-label="Open shopping cart" id="cart-trigger">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-badge">0</span>
+        </button>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Navigation Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================================
+       HERO SECTION
+       ========================================================================== -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <span class="hero-tagline">Exquisite Craftsmanship</span>
+          <h1 class="hero-title">
+            Discover the Art of
+            <span>Luxury Fragrance</span>
+          </h1>
+          <p class="hero-description">
+            Experience our curated collections of rare ingredients, blended to perfection for those who seek to leave a lasting impression of sophisticated elegance.
+          </p>
+          <a href="#shop" class="btn-primary" id="btn-hero-shop">
+            Shop Now <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+        
+        <div class="hero-image-container">
+          <div class="hero-image-wrapper">
+            <img src="images/hero_perfume.png" alt="Velora Signature Perfume Bottle" class="hero-image" id="hero-img-bottle">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       ABOUT BRAND SECTION
+       ========================================================================== -->
+  <section class="about fade-in-section" id="about">
+    <div class="container">
+      <div class="about-card">
+        <span class="about-subtitle">Our Philosophy</span>
+        <h2 class="about-title">
+          "Timeless scents that define elegance"
+        </h2>
+        <p class="about-text">
+          At Velora Perfumes, we believe fragrance is the ultimate accessory. Each bottle is a symphony of meticulously sourced extracts, designed to ignite emotions, evoke memories, and elevate your personal presence. Discover luxury crafted beyond borders.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SHOP / FEATURED COLLECTION SECTION
+       ========================================================================== -->
+  <section class="products" id="shop">
+    <div class="container">
+      <h2 class="section-title">Featured Collection</h2>
+      
+      <!-- Category Tabs -->
+      <div class="tabs-container">
+        <button class="tab-btn active" data-category="all" id="tab-all">All</button>
+        <button class="tab-btn" data-category="men" id="tab-men">Men's Perfume</button>
+        <button class="tab-btn" data-category="women" id="tab-women">Women's Perfumes</button>
+        <button class="tab-btn" data-category="bestseller" id="tab-best">Best Sellers</button>
+        <button class="tab-btn" data-category="new" id="tab-new">New Arrivals</button>
+      </div>
+      
+      <!-- Dynamic Products Grid -->
+      <div class="products-grid" id="products-grid">
+        <!-- Rendered dynamically by app.js -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       CONTACT SECTION
+       ========================================================================== -->
+  <section class="contact fade-in-section" id="contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info-col">
+          <h2 class="section-title" style="text-align: left; margin-bottom: 1.5rem;">Get in Touch</h2>
+          <p class="contact-header-desc">
+            Have questions about our collections or need help finding your signature scent? Our fragrance experts are here to assist you.
+          </p>
+          
+          <div class="contact-details">
+            <div class="contact-detail-item">
+              <i class="fas fa-map-marker-alt contact-icon"></i>
+              <div>
+                <span class="contact-text-label">House of Velora</span>
+                <p class="contact-text-val">128 Luxury Avenue, Knightsbridge, London</p>
+              </div>
+            </div>
+            
+            <div class="contact-detail-item">
+              <i class="fas fa-phone-alt contact-icon"></i>
+              <div>
+                <span class="contact-text-label">Call Our Concierge</span>
+                <p class="contact-text-val">+44 (0) 20 7946 0921</p>
+              </div>
+            </div>
+            
+            <div class="contact-detail-item">
+              <i class="fas fa-envelope contact-icon"></i>
+              <div>
+                <span class="contact-text-label">Email Inquiries</span>
+                <p class="contact-text-val">concierge@veloraperfumes.com</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <div class="contact-form-col">
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="contact-name" class="form-label">Name</label>
+              <input type="text" id="contact-name" class="form-input" placeholder="Your name" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="contact-email" class="form-label">Email Address</label>
+              <input type="email" id="contact-email" class="form-input" placeholder="yourname@email.com" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="contact-message" class="form-label">Your Message</label>
+              <textarea id="contact-message" class="form-input" placeholder="How can we assist you?" required></textarea>
+            </div>
+            
+            <button type="submit" class="btn-primary btn-submit" id="btn-contact-submit">
+              Send Message <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================================
+       SHOPPING CART DRAWER
+       ========================================================================== -->
+  <div class="cart-drawer-overlay" id="cart-drawer-overlay"></div>
+  <div class="cart-drawer" id="cart-drawer">
+    <div class="cart-header">
+      <h3 class="cart-title">Your Collection</h3>
+      <button class="btn-close-cart" id="btn-close-cart" aria-label="Close cart">
+        <i class="fas fa-times"></i>
+      </button>
+    </div>
+    
+    <div class="cart-items-container" id="cart-items-container">
+      <!-- Populated dynamically by app.js -->
+    </div>
+    
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span class="cart-total-label">Subtotal</span>
+        <span class="cart-total-value" id="cart-total-val">$0.00</span>
+      </div>
+      <button class="btn-primary btn-checkout" id="btn-checkout">
+        Proceed to Checkout <i class="fas fa-shopping-bag"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       PRODUCT DETAIL MODAL
+       ========================================================================== -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal-content">
+      <button class="btn-close-modal" id="btn-close-modal" aria-label="Close modal">
+        <i class="fas fa-times"></i>
+      </button>
+      
+      <div class="modal-grid">
+        <div class="modal-image-wrapper">
+          <img src="" alt="" class="modal-image" id="modal-image">
+        </div>
+        
+        <div class="modal-body">
+          <span class="modal-cat" id="modal-cat">Collection</span>
+          <h2 class="modal-title" id="modal-title">Product Name</h2>
+          <span class="modal-price" id="modal-price">$0.00</span>
+          
+          <p class="modal-desc" id="modal-desc">
+            Product description loaded dynamically.
+          </p>
+          
+          <div class="modal-notes-grid">
+            <div class="note-item">
+              <span>Top Note</span>
+              <p id="modal-note-top">-</p>
+            </div>
+            <div class="note-item">
+              <span>Heart Note</span>
+              <p id="modal-note-mid">-</p>
+            </div>
+            <div class="note-item" style="grid-column: span 2; margin-top: 0.5rem;">
+              <span>Base Note</span>
+              <p id="modal-note-base">-</p>
+            </div>
+          </div>
+          
+          <span class="size-selector-label">Select Bottle Size</span>
+          <div class="size-options">
+            <button class="size-btn" data-size="50ml">50 ML</button>
+            <button class="size-btn active" data-size="100ml">100 ML</button>
+          </div>
+          
+          <div class="modal-action">
+            <button class="btn-primary btn-modal-add" id="btn-modal-add">
+              Add to Collection <i class="fas fa-plus"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================================================
+       SUCCESS CHECKOUT MODAL
+       ========================================================================== -->
+  <div class="success-modal" id="success-modal">
+    <div class="success-modal-content">
+      <i class="fas fa-gem success-icon"></i>
+      <h2 class="font-serif text-gold" style="font-size: 2rem; margin-bottom: 1rem;">Order Placed Successfully</h2>
+      <p style="color: var(--gray-muted); margin-bottom: 2rem;">
+        Your selection has been registered. Our private courier service will contact you for delivery arrangements.
+      </p>
+      <button class="btn-primary" id="btn-close-success" style="width: 100%;">
+        Return to Store
+      </button>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- ==========================================================================
+       FOOTER SECTION
+       ========================================================================== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <span class="footer-brand">VELORA</span>
+          <p class="footer-desc">
+            Scent has the power to redefine spaces, capture attention, and leave an indelible signature of absolute elegance. Follow your senses.
+          </p>
+          <div class="footer-socials">
+            <a href="#" class="social-link" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-links-col">
+          <h4 class="footer-col-title">Quick Links</h4>
+          <div class="footer-links">
+            <a href="#home" class="footer-link">Home</a>
+            <a href="#shop" class="footer-link">Shop Collection</a>
+            <a href="#about" class="footer-link">About Brand</a>
+            <a href="#contact" class="footer-link">Contact Concierge</a>
+          </div>
+        </div>
+        
+        <div class="footer-links-col">
+          <h4 class="footer-col-title">Collections</h4>
+          <div class="footer-links">
+            <a href="#shop" class="footer-link" onclick="document.querySelector('[data-category=\'men\']').click()">Men's Fragrance</a>
+            <a href="#shop" class="footer-link" onclick="document.querySelector('[data-category=\'women\']').click()">Women's Fragrance</a>
+            <a href="#shop" class="footer-link" onclick="document.querySelector('[data-category=\'bestseller\']').click()">Best Sellers</a>
+            <a href="#shop" class="footer-link" onclick="document.querySelector('[data-category=\'new\']').click()">New Arrivals</a>
+          </div>
+        </div>
+        
+        <div class="footer-newsletter">
+          <h4 class="footer-col-title">Join Our Circle</h4>
+          <p class="footer-desc">
+            Subscribe to receive private sale invitations, exclusive fragrance releases, and concierge updates.
+          </p>
+          <form class="newsletter-form" id="newsletter-form">
+            <input type="email" class="newsletter-input" placeholder="your.email@domain.com" required aria-label="Email Address">
+            <button type="submit" class="btn-newsletter" aria-label="Subscribe">
+              <i class="fas fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 Velora Perfumes. All Rights Reserved.</p>
+        <div class="footer-legal-links">
+          <a href="#" class="footer-legal-link">Privacy Policy</a>
+          <a href="#" class="footer-legal-link">Terms & Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Custom JavaScript File -->
+  <script src="app.js"></script>
+</body>
+</html>
